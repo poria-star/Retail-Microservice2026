@@ -1,0 +1,12 @@
+Important production note: This is a learning implementation. Session values alone do not provide robust authentication. For a production application, use ASP.NET Core Cookie Authentication, authorize protected endpoints, protect session/cookie settings, and handle API failures and timeouts. Your current API also does not issue JWT, so the MVC session is local to the web application.
+
+My recommendation: First complete and run these two projects successfully. Then we can improve this implementation with Cookie Authentication, authorization attributes, centralized exception handling and a common API response model.
+
+
+
+HttpContext.Session.SetString("UserName", result.Data.Name);
+
+HttpContext.Session.SetString("UserEmail", result.Data.Email);
+
+
+Remember: AddSession() registers the session services, whereas UseSession() activates the Session middleware. You need both.

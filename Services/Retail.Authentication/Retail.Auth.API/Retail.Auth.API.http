@@ -1,0 +1,6 @@
+@Retail.Auth.API_HostAddress = http://localhost:5208
+
+GET {{Retail.Auth.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

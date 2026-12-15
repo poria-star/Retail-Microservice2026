@@ -1,0 +1,6 @@
+@Retail.Notification.API_HostAddress = http://localhost:5139
+
+GET {{Retail.Notification.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
