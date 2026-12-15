@@ -7,5 +7,9 @@ namespace Retail.Auth.API.Controllers
     [ApiController]
     public class DummyController : ControllerBase
     {
+        public void Show()
+        {
+            int d = 8 + 9;
+        }
     }
 }
