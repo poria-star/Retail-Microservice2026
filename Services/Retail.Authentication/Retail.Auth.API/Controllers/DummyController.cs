@@ -9,8 +9,8 @@ namespace Retail.Auth.API.Controllers
     {
         public void Show()
         {
-            int d = 8 + 9;
-            d= d + 1;
+            int d = 8 + 9+7+6+4;
+            d= d ;
         }
     }
 }
