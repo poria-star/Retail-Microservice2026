@@ -8,6 +8,6 @@ namespace Retail.Auth.Business.IServices
 {
     internal class IDev
     {
-        int a;
+        int a,b;
     }
 }

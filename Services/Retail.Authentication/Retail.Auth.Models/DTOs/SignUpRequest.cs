@@ -13,6 +13,7 @@ namespace Retail.Auth.Models.DTOs
         public int TenantId { get; set; }
         [Required]
         public int RoleId { get; set; }
+        public int RoleId1 { get; set; }
 
         [Required]
         [StringLength(150)]

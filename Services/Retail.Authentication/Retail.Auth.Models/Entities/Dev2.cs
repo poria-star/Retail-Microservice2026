@@ -8,5 +8,6 @@ namespace Retail.Auth.Models.Entities
 {
     internal class Dev2
     {
+        int dev;
     }
 }

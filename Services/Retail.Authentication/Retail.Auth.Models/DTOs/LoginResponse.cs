@@ -17,5 +17,6 @@ namespace Retail.Auth.Models.DTOs
         public List<string> Roles { get; set; } = new();
 
         public string Token { get; set; } = string.Empty;
+        public string Token2 { get; set; } = string.Empty;
     }
 }
