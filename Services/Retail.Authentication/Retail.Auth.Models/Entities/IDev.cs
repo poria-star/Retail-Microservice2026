@@ -9,5 +9,6 @@ namespace Retail.Auth.Models.Entities
     internal class IDev
     {
         int c;
+        int d;
     }
 }
