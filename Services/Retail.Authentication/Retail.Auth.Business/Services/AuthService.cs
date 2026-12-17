@@ -215,5 +215,10 @@ namespace Retail.Auth.Business.Services
                 Message = "User registered successfully."
             };
         }
+
+        public Task<SignUpResponse> Dev2(SignUpRequest request)
+        {
+            throw new NotImplementedException();
+        }
     }
 }
