@@ -71,7 +71,7 @@ namespace Retail.Auth.API.Controllers
 
         public void Dev11()
         {
-
+            int c = 45;
         }
 
         public void Dev2()
