@@ -69,6 +69,11 @@ namespace Retail.Auth.API.Controllers
             int c = 10 + 25;
         }
 
+        public void Dev1()
+        {
+
+        }
+
         public void Dev2()
         {
             int d = 3 + 4;
