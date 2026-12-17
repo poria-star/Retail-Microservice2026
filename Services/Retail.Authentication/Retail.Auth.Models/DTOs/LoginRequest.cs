@@ -12,5 +12,6 @@ namespace Retail.Auth.Models.DTOs
         public string Email { get; set; } = string.Empty;
         public string Email1 { get; set; } = string.Empty;
         public string Password { get; set; } = string.Empty;
+        public string Passwordd { get; set; } = string.Empty;
     }
 }
