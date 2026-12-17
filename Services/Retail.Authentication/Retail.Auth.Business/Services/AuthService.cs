@@ -220,5 +220,10 @@ namespace Retail.Auth.Business.Services
         {
             throw new NotImplementedException();
         }
+
+        public Task<SignUpResponse> Dev3(SignUpRequest request)
+        {
+            throw new NotImplementedException();
+        }
     }
 }

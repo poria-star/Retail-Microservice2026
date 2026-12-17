@@ -66,10 +66,10 @@ namespace Retail.Auth.API.Controllers
 
         public void Test()
         {
-            int c = 10 + 25;
+            int c = 10 + 25+45;
         }
 
-        public void Dev1()
+        public void Dev11()
         {
 
         }
@@ -81,7 +81,7 @@ namespace Retail.Auth.API.Controllers
 
         public void Dev3()
         {
-            int d = 3 + 4 + 7 + 8;
+            int d = 3 + 4 + 7 + 8+7;
         }
     }
 }

@@ -12,6 +12,6 @@ namespace Retail.Auth.Business.IServices
         Task<LoginResponse?> LoginAsync(LoginRequest request);
         Task<SignUpResponse> SignUpAsync(SignUpRequest request);
 
-        Task<SignUpResponse> Dev2(SignUpRequest request);
+        Task<SignUpResponse> Dev3(SignUpRequest request);
     }
 }
